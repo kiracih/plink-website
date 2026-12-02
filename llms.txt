@@ -10,6 +10,7 @@
 - [Yamaha Smart Pianist vs Plink: can you use both?](https://kiracih.github.io/plink-website/guides/yamaha-smart-pianist-and-plink.html): what each does; how to connect both on Yamaha pianos.
 - [Kawai PianoRemote vs Plink: can you use both?](https://kiracih.github.io/plink-website/guides/kawai-pianoremote-and-plink.html): what each does; one Bluetooth device per piano; apps on that device share it.
 - [Using forScore with a digital piano and a practice tracker](https://kiracih.github.io/plink-website/guides/forscore-and-plink.html): forScore counts time a score is open, Plink counts playing; one Bluetooth device per piano, so a second device uses USB.
+- [How to connect a Casio digital piano to an iPhone or iPad](https://kiracih.github.io/plink-website/guides/connect-casio-piano-iphone-midi.html): USB cable, or the WU-BT10 adapter for Bluetooth MIDI on most Privia and Celviano models; PX-S1000/3000 built-in Bluetooth is audio.
 
 ## About
 
