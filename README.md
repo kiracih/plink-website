@@ -12,6 +12,7 @@ Static HTML and CSS, no build step, served by GitHub Pages from `main` at the ro
   "Last updated" date and Article JSON-LD, and goes into `sitemap.xml` and `llms.txt`.
 - `style.css`: the app's colours (Theme.swift), light and dark.
 - `sitemap.xml`, `llms.txt`: every page, with its last-changed date. Add new pages to both.
+- `robots.txt`: allows every crawler, AI assistants included, and points to the sitemap.
 - `.github/workflows/indexnow.yml` and the `<key>.txt` file: tell Bing about the pages after
   every push to main (ChatGPT search draws on Bing).
 - Every page has a canonical URL and a meta description. The home page has
