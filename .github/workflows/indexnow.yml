@@ -18,5 +18,5 @@ jobs:
       - name: Ping IndexNow
         run: |
           urls=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | python3 -c 'import json,sys; print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
-          body=$(printf '{"host":"kiracih.github.io","key":"84134e928b035071058214494005d60f","keyLocation":"https://kiracih.github.io/plink-website/84134e928b035071058214494005d60f.txt","urlList":%s}' "$urls")
+          body=$(printf '{"host":"plinkpiano.com","key":"84134e928b035071058214494005d60f","keyLocation":"https://plinkpiano.com/84134e928b035071058214494005d60f.txt","urlList":%s}' "$urls")
           curl -sS -o /dev/null -w "%{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$body"
