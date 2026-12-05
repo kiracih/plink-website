@@ -18,4 +18,6 @@ Static HTML and CSS, no build step, served by GitHub Pages from `main` at the ro
   SoftwareApplication JSON-LD that matches its visible text; add `offers` and the App Store
   link once the app is live.
 
-A custom domain (plinkpiano.com) can come later: add a `CNAME` file and set the DNS.
+Custom domain: the `CNAME` file holds plinkpiano.com. Cloudflare DNS has the four GitHub Pages
+A records, the four AAAA records and `www` CNAME to kiracih.github.io, all DNS only (grey
+cloud) so GitHub can issue the HTTPS certificate. Enforce HTTPS is on in Settings → Pages.
