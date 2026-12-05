@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano Bluetooth MIDI won&#39;t connect to an app? A checklist</title>
+<meta name="description" content="Most Bluetooth MIDI problems come from five things: the piano's Bluetooth is off, another phone holds the connection, it's Bluetooth audio not MIDI, an old pairing is stuck, or the piano's firmware is old. Steps for iPhone and iPad.">
+<link rel="canonical" href="https://plinkpiano.com/guides/piano-bluetooth-midi-wont-connect.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Piano Bluetooth MIDI won't connect to an app? A checklist">
+<meta property="og:description" content="Most Bluetooth MIDI problems come from five things: the piano's Bluetooth is off, another phone holds the connection, it's Bluetooth audio not MIDI, an old pairing is stuck, or the piano's firmware is old. Steps for iPhone and iPad.">
+<meta property="og:url" content="https://plinkpiano.com/guides/piano-bluetooth-midi-wont-connect.html">
+<meta property="og:image" content="https://plinkpiano.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Piano Bluetooth MIDI won't connect to an app? A checklist",
+  "description": "Most Bluetooth MIDI problems come from five things: the piano's Bluetooth is off, another phone holds the connection, it's Bluetooth audio not MIDI, an old pairing is stuck, or the piano's firmware is old. Steps for iPhone and iPad.",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "mainEntityOfPage": "https://plinkpiano.com/guides/piano-bluetooth-midi-wont-connect.html",
+  "publisher": { "@type": "Organization", "name": "Plink Piano", "url": "https://plinkpiano.com/" }
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href=".././"><img src="../icon-256.png" alt="">Plink</a>
+  <nav><a href="../guides/">Guides</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></nav>
+</header>
+<main class="doc">
+<h1>Piano Bluetooth MIDI won&#39;t connect to an app? A checklist</h1>
+<p class="updated">Last updated <time datetime="2026-12-05">5 December 2026</time></p>
+
+<p class="answer"><b>Short answer:</b> go through the list below in order; most problems are fixed by step 3. If nothing works, use a USB cable: it always works and needs no pairing.</p>
+
+<h2>The checklist</h2>
+<ol>
+  <li><b>Is it Bluetooth MIDI, not Bluetooth audio?</b> Many pianos have Bluetooth <i>audio</i> only, for playing phone music through the piano&#39;s speakers. Apps need Bluetooth <i>MIDI</i>. Check the spec sheet. Some pianos need an adapter (Yamaha UD-BT01, Casio WU-BT10).</li>
+  <li><b>Is the piano&#39;s Bluetooth on?</b> On many Roland pianos, hold [Function] and press the lowest key (A0). Kawai and others: see your manual.</li>
+  <li><b>Is another phone or tablet already connected?</b> A piano&#39;s Bluetooth MIDI usually talks to one device at a time. Turn Bluetooth off on the other device. Apps on the <i>same</i> device can share it; we saw this on a Roland FP-30X.</li>
+  <li><b>Close all apps, then reopen only the one you want.</b> Roland&#39;s manuals give this as the first step.</li>
+  <li><b>Forget the old pairing.</b> In iOS Settings › Bluetooth, tap ⓘ next to the piano&#39;s MIDI name, tap <b>Forget This Device</b>, switch Bluetooth off and on, and pair again.</li>
+  <li><b>Pair where your app tells you to.</b> Most MIDI apps connect from their own Bluetooth screen, and the piano may never show as &quot;Connected&quot; in iOS Settings. Kawai&#39;s PianoRemote asks you to pair in iOS Settings first. Follow the app&#39;s own steps.</li>
+  <li><b>Let the app use Bluetooth.</b> iOS Settings › Privacy &amp; Security › Bluetooth: make sure your app is switched on.</li>
+  <li><b>Update the piano&#39;s firmware and the app.</b> Both Roland and Kawai list this as a fix.</li>
+  <li><b>Restart the iPhone or iPad and the piano.</b></li>
+  <li><b>Still nothing? Use the cable.</b> The piano&#39;s USB computer port plus a USB-C to USB-B cable (or a Lightning camera adapter) works with every MIDI app.</li>
+</ol>
+
+<h2>Quick reference</h2>
+<div class="table"><table>
+<thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><th scope="row">Piano not in the app&#39;s list</th><td>Bluetooth off, or another device holds it</td><td>Steps 2–3</td></tr>
+<tr><th scope="row">Piano listed in iOS Settings, not in the app</th><td>Old pairing, or audio not MIDI</td><td>Steps 1, 5</td></tr>
+<tr><th scope="row">Connects, but no notes arrive</th><td>Connected to the wrong device, or a stale link</td><td>Steps 3–5</td></tr>
+<tr><th scope="row">Worked yesterday, not today</th><td>Another phone reconnected, or old firmware</td><td>Steps 3, 8</td></tr>
+</tbody>
+</table></div>
+
+<h2>Logging practice once it works</h2>
+<p>Once connected, <b>Plink</b> (our app) logs your practice time, streaks and pieces by itself. It has its own &quot;Pair a Bluetooth piano&quot; screen and also works over USB.</p>
+<p class="source">Sources (read 5 Dec 2026): Roland FP-40 reference manual, &quot;If you can&#39;t connect via Bluetooth&quot; (static.roland.com); Roland support, &quot;I can&#39;t connect my mobile device to the piano&quot; (support.roland.com); Roland GO:PIANO88 reference, &quot;If pairing doesn&#39;t work&quot; (static.roland.com); Kawai FAQs on PianoRemote and Bluetooth MIDI with iOS (kawaius.com); Piano Marvel, &quot;Keyboard Not Detected (iPhone &amp; iPad)&quot; (support.pianomarvel.com).</p>
+<p>See also: <a href="beginner-digital-piano-iphone-midi.html">Will my beginner digital piano work with a practice app?</a> · <a href="connect-roland-fp-30x-iphone.html">Connect a Roland FP-30X to iPhone</a> · <a href="connect-casio-piano-iphone-midi.html">Connect a Casio digital piano</a></p>
+
+<p class="fine">Roland, Kawai, PianoRemote, Yamaha, Casio and Piano Marvel are trademarks of their owners. iPhone, iPad and Lightning are trademarks of Apple Inc. Plink is not affiliated with any of them.</p>
+</main>
+<footer>
+  <span>© 2026 Plink Piano</span>
+  <a href="../guides/">Guides</a>
+  <a href="../privacy.html">Privacy policy</a>
+  <a href="../terms.html">Terms of use</a>
+  <a href="mailto:support@plinkpiano.com">Contact</a>
+  <span>Roland, Yamaha, Kawai, Casio and other product names are trademarks of their owners; Plink is not affiliated with them.</span>
+</footer>
+</div>
+</body>
+</html>

@@ -12,6 +12,7 @@
 - [Using forScore with a digital piano and a practice tracker](https://plinkpiano.com/guides/forscore-and-plink.html): forScore counts time a score is open, Plink counts playing; one Bluetooth device per piano, so a second device uses USB.
 - [How to connect a Casio digital piano to an iPhone or iPad](https://plinkpiano.com/guides/connect-casio-piano-iphone-midi.html): USB cable, or the WU-BT10 adapter for Bluetooth MIDI on most Privia and Celviano models; PX-S1000/3000 built-in Bluetooth is audio.
 - [Will my beginner digital piano work with a practice app on iPhone?](https://plinkpiano.com/guides/beginner-digital-piano-iphone-midi.html): USB MIDI on all common beginner models; Bluetooth MIDI built in on Roland FP-10 and Kawai ES120, audio only on Yamaha P-225 (UD-BT01 adds MIDI); cable steps.
+- [Piano Bluetooth MIDI won't connect to an app? A checklist](https://plinkpiano.com/guides/piano-bluetooth-midi-wont-connect.html): 10-step checklist for iPhone/iPad (Bluetooth audio vs MIDI, one device at a time, forget and re-pair, iOS Bluetooth permission, firmware, USB fallback) and a symptom table.
 - [How long should an adult beginner practise piano?](https://plinkpiano.com/guides/how-long-adult-beginner-practice-piano.html): 15-30 minutes on most days; frequency beats length; teacher advice and research (sleep consolidation, spacing) summarised.
 
 ## About
