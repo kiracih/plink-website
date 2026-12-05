@@ -5,13 +5,14 @@ Static HTML and CSS, no build step, served by GitHub Pages from `main` at the ro
 
 - `index.html`: the home page.
 - `privacy.html`: the privacy policy. App Store Connect's privacy policy URL points here.
-- `support.html`: help and contact. App Store Connect's support URL points here; swap the GitHub issues link for the support email once the owner picks one.
+- `support.html`: help and contact. App Store Connect's support URL points here; contact is the support email, support@plinkpiano.com (iCloud+). Never link visitors to this repo or its issues.
 - `terms.html`: the terms of use. Subscriptions use Apple's standard EULA plus these terms.
 - `guides/`: answer pages for search engines and AI assistants (GEO plan:
   /mnt/project-files/website/geo/plan.md). Each answers in its first lines, carries a
   "Last updated" date and Article JSON-LD, and goes into `sitemap.xml` and `llms.txt`.
 - `style.css`: the app's colours (Theme.swift), light and dark.
 - `sitemap.xml`, `llms.txt`: every page, with its last-changed date. Add new pages to both.
+- `robots.txt`: allows every crawler, AI assistants included, and points to the sitemap.
 - `.github/workflows/indexnow.yml` and the `<key>.txt` file: tell Bing about the pages after
   every push to main (ChatGPT search draws on Bing).
 - Every page has a canonical URL and a meta description. The home page has
