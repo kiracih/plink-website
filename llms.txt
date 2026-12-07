@@ -4,6 +4,7 @@
 
 ## Guides
 
+- [Easy Christmas carols to play on a digital piano](https://plinkpiano.com/guides/christmas-carols-piano.html): six public-domain carols ranked easiest first (Jingle Bells, Joy to the World, O Christmas Tree, Silent Night, Deck the Halls, We Wish You a Merry Christmas), what is tricky in each, a few-day practice plan; Plink has them as Melody and Both hands challenges until 6 Jan.
 - [How to connect a Roland FP-30X to an iPhone or iPad](https://plinkpiano.com/guides/connect-roland-fp-30x-iphone.html): USB cable or Bluetooth MIDI paired inside the app, and troubleshooting.
 - [How to track piano practice automatically](https://plinkpiano.com/guides/track-piano-practice-automatically.html): manual journals, lesson apps, simple MIDI timers, recorder boxes and Plink compared.
 - [Roland Piano App vs Plink: can you use both?](https://plinkpiano.com/guides/roland-piano-app-and-plink.html): what each does; both can share one Bluetooth connection on the same iPhone (tested on an FP-30X).

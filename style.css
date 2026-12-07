@@ -73,3 +73,7 @@ footer a { color: var(--muted); }
 .doc .guides { list-style: none; padding: 0; display: grid; gap: 14px; }
 .doc .guides li { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 20px; margin: 0; }
 .doc .guides span { color: var(--muted); font-size: 15px; }
+
+/* seasonal notice on the home page (remove after 6 Jan 2027) */
+.season { background: var(--card); border: 1.5px solid var(--line); border-left: 6px solid #FFC93C; border-radius: 18px; padding: 14px 20px; margin: 0 0 24px; }
+.season p { margin: 0; }
