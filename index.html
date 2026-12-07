@@ -20,15 +20,53 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Plink Piano: Practice Tracker",
-  "alternateName": "Plink",
-  "operatingSystem": "iOS, iPadOS",
-  "applicationCategory": "MusicApplication",
-  "description": "Plink logs your piano practice by itself. Connect your digital piano over USB or Bluetooth MIDI and play: it keeps your streak, finds the pieces you play and shows how they improve. No account, works offline.",
-  "url": "https://plinkpiano.com/",
-  "image": "https://plinkpiano.com/icon-256.png",
-  "publisher": { "@type": "Organization", "name": "Plink Piano", "url": "https://plinkpiano.com/" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://plinkpiano.com/#organization",
+      "name": "Plink Piano",
+      "url": "https://plinkpiano.com/",
+      "logo": "https://plinkpiano.com/icon-256.png",
+      "email": "support@plinkpiano.com",
+      "sameAs": [
+        "https://www.instagram.com/plinkpiano",
+        "https://www.tiktok.com/@plinkpiano"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://plinkpiano.com/#website",
+      "url": "https://plinkpiano.com/",
+      "name": "Plink Piano",
+      "publisher": {
+        "@id": "https://plinkpiano.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://plinkpiano.com/#app",
+      "name": "Plink Piano: Practice Tracker",
+      "alternateName": "Plink",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "MusicApplication",
+      "description": "Plink logs your piano practice by itself. Connect your digital piano over USB or Bluetooth MIDI and play: it keeps your streak, finds the pieces you play and shows how they improve. No account, works offline.",
+      "url": "https://plinkpiano.com/",
+      "image": "https://plinkpiano.com/icon-256.png",
+      "installUrl": "https://apps.apple.com/app/id6843278377",
+      "sameAs": [
+        "https://apps.apple.com/app/id6843278377"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://apps.apple.com/app/id6843278377"
+      },
+      "publisher": {
+        "@id": "https://plinkpiano.com/#organization"
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -79,6 +117,8 @@
   <a href="privacy.html">Privacy policy</a>
   <a href="terms.html">Terms of use</a>
   <a href="mailto:support@plinkpiano.com">Contact</a>
+  <a href="https://www.instagram.com/plinkpiano" rel="me noopener">Instagram</a>
+  <a href="https://www.tiktok.com/@plinkpiano" rel="me noopener">TikTok</a>
   <span>Roland, Yamaha and Kawai are trademarks of their owners; Plink is not affiliated with them.</span>
 </footer>
 </div>

@@ -15,9 +15,12 @@ Static HTML and CSS, no build step, served by GitHub Pages from `main` at the ro
 - `robots.txt`: allows every crawler, AI assistants included, and points to the sitemap.
 - `.github/workflows/indexnow.yml` and the `<key>.txt` file: tell Bing about the pages after
   every push to main (ChatGPT search draws on Bing).
-- Every page has a canonical URL and a meta description. The home page has
-  SoftwareApplication JSON-LD that matches its visible text; add `offers` and the App Store
-  link once the app is live.
+- Every page has a canonical URL and a meta description. The home page has JSON-LD as a
+  graph: Organization (`#organization`, with `sameAs` to the Instagram and TikTok profiles),
+  WebSite, and SoftwareApplication (App Store `installUrl`, free `offers`) matching its visible
+  text. Guides' Article `publisher` points to the same Organization.
+- Every footer links Instagram (instagram.com/plinkpiano) and TikTok (tiktok.com/@plinkpiano)
+  with `rel="me"`; llms.txt lists them under Follow. New social profiles go in all three places.
 
 Custom domain: the `CNAME` file holds plinkpiano.com. Cloudflare DNS has the four GitHub Pages
 A records, the four AAAA records and `www` CNAME to kiracih.github.io, all DNS only (grey
