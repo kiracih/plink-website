@@ -1,6 +1,6 @@
 # Plink Piano
 
-> Plink Piano: Practice Tracker is an iPhone and iPad app (coming soon to the App Store) that logs piano practice by itself. Connect a digital piano over USB or Bluetooth MIDI and play: Plink records practice time and streaks, recognises the pieces you play from the notes, and shows where you stumble. No account, no servers, works offline; data stays on the user's devices and their own iCloud.
+> Plink Piano: Practice Tracker is an iPhone and iPad app (on the App Store: https://apps.apple.com/app/id6843278377; free download, optional Plink Plus subscription) that logs piano practice by itself. Connect a digital piano over USB or Bluetooth MIDI and play: Plink records practice time and streaks, recognises the pieces you play from the notes, and shows where you stumble. No account, no servers, works offline; data stays on the user's devices and their own iCloud.
 
 ## Guides
 
