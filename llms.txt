@@ -15,6 +15,29 @@
 - [Piano Bluetooth MIDI won't connect to an app? A checklist](https://plinkpiano.com/guides/piano-bluetooth-midi-wont-connect.html): 10-step checklist for iPhone/iPad (Bluetooth audio vs MIDI, one device at a time, forget and re-pair, iOS Bluetooth permission, firmware, USB fallback) and a symptom table.
 - [How long should an adult beginner practise piano?](https://plinkpiano.com/guides/how-long-adult-beginner-practice-piano.html): 15-30 minutes on most days; frequency beats length; teacher advice and research (sleep consolidation, spacing) summarised.
 
+## Connect guides by model
+
+- [Connect your digital piano to an iPhone or iPad: guides for 20 models](https://plinkpiano.com/guides/connect-digital-piano-iphone-by-model.html): table of 20 popular models with Bluetooth MIDI (built in, audio only, adapter, none) and the USB port to use.
+- [How to connect a Roland FP-10 to an iPhone or iPad](https://plinkpiano.com/guides/connect-roland-fp-10-iphone.html): Bluetooth MIDI: yes, built in; USB: USB COMPUTER port (USB Type B); maker app: Roland Piano App (its rhythm function is not available on the FP-10).
+- [How to connect a Roland FP-60X to an iPhone or iPad](https://plinkpiano.com/guides/connect-roland-fp-60x-iphone.html): Bluetooth MIDI: yes, built in; USB: USB Computer port (USB B type, USB MIDI and audio); maker app: Roland Piano App, Piano Designer.
+- [How to connect a Roland FP-90X to an iPhone or iPad](https://plinkpiano.com/guides/connect-roland-fp-90x-iphone.html): Bluetooth MIDI: yes, built in; USB: USB Computer port (USB B type, USB MIDI and audio); maker app: Roland Piano App, Piano Designer.
+- [How to connect a Roland RP107 to an iPhone or iPad](https://plinkpiano.com/guides/connect-roland-rp107-iphone.html): Bluetooth MIDI: yes, built in; USB: USB Computer port (USB B type); maker app: Roland Piano App.
+- [How to connect a Roland GO:PIANO88 to an iPhone or iPad](https://plinkpiano.com/guides/connect-roland-go-piano88-iphone.html): Bluetooth MIDI: yes, built in; USB: GO-88P: USB COMPUTER port (USB Type B). GO-88PX: USB Computer port (USB Type-C, class compliant for audio and MIDI); maker app: Roland Piano App (named for the GO-88PX).
+- [How to connect a Yamaha P-45 to an iPhone or iPad](https://plinkpiano.com/guides/connect-yamaha-p-45-iphone.html): Bluetooth MIDI: no; USB: USB TO HOST; maker app: Yamaha lists compatible apps on the model’s Apps page.
+- [How to connect a Yamaha P-125 to an iPhone or iPad](https://plinkpiano.com/guides/connect-yamaha-p-125-iphone.html): Bluetooth MIDI: no; USB: USB TO HOST; maker app: Smart Pianist (version 2.0 supports the P-125).
+- [How to connect a Yamaha P-145 and P-145BT to an iPhone or iPad](https://plinkpiano.com/guides/connect-yamaha-p-145-iphone.html): Bluetooth MIDI: no (bluetooth audio only); USB: USB TO HOST (also works as a USB audio interface); maker app: Smart Pianist (by cable, or wirelessly with the UD-BT01 on iOS); Rec’n’Share needs a cable.
+- [How to connect a Yamaha P-225 to an iPhone or iPad](https://plinkpiano.com/guides/connect-yamaha-p-225-iphone.html): Bluetooth MIDI: no (bluetooth audio only); USB: USB TO HOST (also works as a USB audio interface); maker app: Smart Pianist (by cable, or wirelessly with the UD-BT01 on iOS); Rec’n’Share needs a cable.
+- [How to connect a Yamaha P-515 to an iPhone or iPad](https://plinkpiano.com/guides/connect-yamaha-p-515-iphone.html): Bluetooth MIDI: no (bluetooth audio only); USB: USB TO HOST (USB TO DEVICE is for a flash drive); maker app: Smart Pianist.
+- [How to connect a Yamaha Arius YDP-145 to an iPhone or iPad](https://plinkpiano.com/guides/connect-yamaha-ydp-145-iphone.html): Bluetooth MIDI: no; USB: USB TO HOST; maker app: Smart Pianist (per retailer listing).
+- [How to connect a Yamaha DGX-670 to an iPhone or iPad](https://plinkpiano.com/guides/connect-yamaha-dgx-670-iphone.html): Bluetooth MIDI: no (bluetooth audio only); USB: USB-TO-HOST (USB-TO-DEVICE is for a flash drive); maker app: Chord Tracker.
+- [How to connect a Kawai ES120 to an iPhone or iPad](https://plinkpiano.com/guides/connect-kawai-es120-iphone.html): Bluetooth MIDI: yes, built in; USB: USB to Host (USB MIDI); maker app: Kawai PianoRemote, PiaBookPlayer.
+- [How to connect a Kawai ES920 to an iPhone or iPad](https://plinkpiano.com/guides/connect-kawai-es920-iphone.html): Bluetooth MIDI: yes, built in; USB: USB to Host (USB to Device is for MP3 and WAV files); maker app: Kawai PianoRemote.
+- [How to connect a Kawai KDP120 to an iPhone or iPad](https://plinkpiano.com/guides/connect-kawai-kdp120-iphone.html): Bluetooth MIDI: yes, built in; USB: USB to Host (USB MIDI); maker app: Kawai PianoRemote, PiaBookPlayer.
+- [How to connect a Casio Privia PX-S1100 to an iPhone or iPad](https://plinkpiano.com/guides/connect-casio-px-s1100-iphone.html): Bluetooth MIDI: with the wu-bt10 adapter; USB: USB Type B (the Type A port is for the WU-BT10 or a flash drive); maker app: CASIO MUSIC SPACE.
+- [How to connect a Casio CDP-S110 to an iPhone or iPad](https://plinkpiano.com/guides/connect-casio-cdp-s110-iphone.html): Bluetooth MIDI: no; USB: USB port, Type B; maker app: CASIO MUSIC SPACE.
+- [How to connect a Korg B2 to an iPhone or iPad](https://plinkpiano.com/guides/connect-korg-b2-iphone.html): Bluetooth MIDI: no; USB: USB Type B (USB MIDI and audio); maker app: KORG Module and KORG Gadget 2 Le (bundled software).
+- [How to connect a Alesis Recital Pro to an iPhone or iPad](https://plinkpiano.com/guides/connect-alesis-recital-pro-iphone.html): Bluetooth MIDI: no; USB: USB-MIDI output (Type-B on the MKII, MIDI and audio); maker app: None of its own; bundles Skoove and Melodics lesson trials.
+
 ## About
 
 - [Home](https://plinkpiano.com/): what Plink does and which pianos it works with.
