@@ -1,0 +1,35 @@
+/* Christmas carols season, 8 Dec 2026 to 6 Jan 2027. Matches the in-app event art.
+   To end the season: remove the xmas.css <link> and the class="xmas" on <body> in index.html,
+   swap the mascot back to plink-happy.svg and delete the .season section. */
+.xmas header.top { position: relative; }
+.xmas header.top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 14px; pointer-events: none;
+  background:
+    radial-gradient(circle at 12px 9px, #FFC93C 0 4px, transparent 5px) 0 0 / 96px 14px repeat-x,
+    radial-gradient(circle at 36px 9px, #D7263D 0 4px, transparent 5px) 0 0 / 96px 14px repeat-x,
+    radial-gradient(circle at 60px 9px, #3CC878 0 4px, transparent 5px) 0 0 / 96px 14px repeat-x,
+    radial-gradient(circle at 84px 9px, #7C9BFF 0 4px, transparent 5px) 0 0 / 96px 14px repeat-x,
+    linear-gradient(#1B1A3A33, #1B1A3A33) 0 4px / 100% 1.5px no-repeat; }
+.xmas::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: .55;
+  background-image:
+    radial-gradient(3px 3px at 20px 30px, #fff, transparent), radial-gradient(2px 2px at 90px 120px, #fff, transparent),
+    radial-gradient(3px 3px at 160px 60px, #fff, transparent), radial-gradient(2px 2px at 230px 170px, #fff, transparent),
+    radial-gradient(2.5px 2.5px at 300px 90px, #fff, transparent);
+  background-size: 320px 220px; animation: snow 18s linear infinite; }
+.xmas .wrap { position: relative; z-index: 1; }
+@keyframes snow { from { background-position: 0 0; } to { background-position: 40px 220px; } }
+@media (prefers-color-scheme: light) { .xmas::before { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .xmas::before { animation: none; } }
+
+.season { display: grid; grid-template-columns: 1.1fr 1fr; gap: 0; margin: 0 0 40px; border-radius: 24px; overflow: hidden;
+  background: #1B1A3A; color: #F3F2FF; border: 0; padding: 0; }
+.season img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 220px; }
+.season .txt { padding: 26px 28px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+.season h2 { color: #fff; font-size: clamp(24px, 3.4vw, 32px); }
+.season h2 span { color: #FFC93C; }
+.season p { margin: 0; color: #CFCDEE; }
+.season .until { display: inline-block; align-self: flex-start; background: #D7263D; color: #fff; font: 800 13px var(--display);
+  border-radius: 999px; padding: 4px 12px; letter-spacing: .02em; }
+.season .links { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 6px; align-items: center; }
+.season .links a { color: #FFC93C; }
+.season .links .btn { background: #FFC93C; color: #1B1A3A; text-decoration: none; border-radius: 12px; padding: 10px 16px; font: 800 15px var(--display); }
+@media (max-width: 760px) { .season { grid-template-columns: 1fr; } .season img { min-height: 0; aspect-ratio: 16 / 9; } }

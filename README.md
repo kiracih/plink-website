@@ -28,3 +28,8 @@ Static HTML and CSS, no build step, served by GitHub Pages from `main` at the ro
 Custom domain: the `CNAME` file holds plinkpiano.com. Cloudflare DNS has the four GitHub Pages
 A records, the four AAAA records and `www` CNAME to kiracih.github.io, all DNS only (grey
 cloud) so GitHub can issue the HTTPS certificate. Enforce HTTPS is on in Settings → Pages.
+
+## Christmas season (8 Dec 2026 to 6 Jan 2027)
+
+`xmas.css` (string lights, snow in dark mode, the carols band), `plink-santa.png` and `christmas-carols.jpg` (the in-app event art).
+After 6 Jan: remove the `xmas.css` link and `class="xmas"` from `index.html` and the carols guide, put `plink-happy.svg` back as the hero mascot, and delete the `.season` section on the home page.
