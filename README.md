@@ -29,6 +29,14 @@ Custom domain: the `CNAME` file holds plinkpiano.com. Cloudflare DNS has the fou
 A records, the four AAAA records and `www` CNAME to kiracih.github.io, all DNS only (grey
 cloud) so GitHub can issue the HTTPS certificate. Enforce HTTPS is on in Settings → Pages.
 
+## Play pages (`play/`)
+
+Browser piano pages that bring visitors in and point them to the app (owner, 9 Dec 2026; board #163).
+- `play/piano.js`: `PlinkPiano` (on-screen keys; click, multi-touch with slides, computer keys by physical position, A = middle C) and `PlinkSampler` (Web Audio, Salamander samples in `play/samples/`, CC BY 3.0, credit in the page footer).
+- `play/carol.js` + `play/play.css`: the play-along (falling notes, live keys, Learn and Play at tempo, app-style result with the App Store card). It reads the song from `<script type="application/json" id="song">` in the page, notes as `[midi, start beat, beats]`, copied from the app's challenge (`tools/challenges.py` in pianotrack-ios) so the arrangement matches.
+- `play/jingle-bells/`: the first page. A new carol = copy this folder, swap the song JSON, title, texts, JSON-LD and `og.png`, then add it to `sitemap.xml`, `llms.txt` and the guides.
+- Nothing is recorded or sent. The left hand plays by itself.
+
 ## Christmas season (8 Dec 2026 to 6 Jan 2027)
 
 `xmas.css` (string lights, snow in dark mode, the carols band), `plink-santa.png` and `christmas-carols.jpg` (the in-app event art).

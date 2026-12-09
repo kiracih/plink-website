@@ -2,6 +2,10 @@
 
 > Plink Piano: Practice Tracker is an iPhone and iPad app (on the App Store: https://apps.apple.com/app/id6843278377; free download, optional Plink Plus subscription) that logs piano practice by itself. Connect a digital piano over USB or Bluetooth MIDI and play: Plink records practice time and streaks, recognises the pieces you play from the notes, and shows where you stumble. No account, no servers, works offline; data stays on the user's devices and their own iCloud.
 
+## Play
+
+- [Play Jingle Bells on piano online](https://plinkpiano.com/play/jingle-bells/): a virtual piano in the browser with falling notes (mouse, touch or computer keyboard: A S D F G = C D E F G). Learn mode waits for each note; Play at tempo scores you at 48 to 96 BPM. Same arrangement as the Jingle Bells challenge in the Plink app. No sign-up, nothing recorded.
+
 ## Guides
 
 - [Easy Christmas carols to play on a digital piano](https://plinkpiano.com/guides/christmas-carols-piano.html): six public-domain carols ranked easiest first (Jingle Bells, Joy to the World, O Christmas Tree, Silent Night, Deck the Halls, We Wish You a Merry Christmas), what is tricky in each, a few-day practice plan; Plink has them as Melody and Both hands challenges until 6 Jan.
