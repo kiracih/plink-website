@@ -20,7 +20,8 @@
 @media (prefers-reduced-motion: reduce) { .pp-key.is-next.pulse { animation: none; } }
 
 /* Stage: the dark play area (like the app's attempt screen). */
-.stage { --s-bg: #14132B; --s-card: #201F42; --s-line: #33325F; --s-ink: #F3F2FF; --s-muted: #B4B3D6;
+.stage { touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+  --s-bg: #14132B; --s-card: #201F42; --s-line: #33325F; --s-ink: #F3F2FF; --s-muted: #B4B3D6;
   position: relative; background: var(--s-bg); color: var(--s-ink); border-radius: 24px; padding: 14px; margin: 18px 0 10px;
   display: grid; grid-template-rows: auto 1fr auto auto; gap: 10px; height: min(78vh, 640px); min-height: 380px; overflow: hidden; }
 .stage-top { display: flex; align-items: center; gap: 10px; min-height: 40px; }
@@ -127,3 +128,8 @@
   .result .mascot-sm { display: none; } .result h2 { font-size: 24px; } .result .strip i { height: 14px; }
   .result .btn-edge { padding: 10px 12px; font-size: 16px; }
 }
+
+/* No zoom, selection or callout while playing on touch screens. */
+.lane, .keys-wrap, .stage-top { touch-action: none; }
+.overlay { touch-action: pan-y; }
+html.no-gestures, html.no-gestures body { overflow: hidden; overscroll-behavior: none; -webkit-user-select: none; user-select: none; }

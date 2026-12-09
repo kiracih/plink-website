@@ -77,6 +77,7 @@
   }
 
   function start() {
+    document.documentElement.classList.add("no-gestures");
     sampler.unlock();
     right.forEach(n => { n.state = null; n.off = 0; }); left.forEach(n => (n.done = false));
     nextIdx = 0; wrong = 0; playing = true;
@@ -96,7 +97,8 @@
 
   function stop(keepFill) {
     playing = false; cancelAnimationFrame(raf); piano.setNext(null); piano.releaseAll();
-    stage.classList.remove("is-playing"); if (!keepFill) stage.classList.remove("fill"); requestAnimationFrame(fitKeys);
+    stage.classList.remove("is-playing");
+    if (!keepFill || !stage.classList.contains("fill")) { stage.classList.remove("fill"); document.documentElement.classList.remove("no-gestures"); } requestAnimationFrame(fitKeys);
   }
 
   function tick(now) {
@@ -224,7 +226,7 @@
   $("#stop").addEventListener("click", () => { if (playing) { stop(); startPanel.hidden = false; } });
   resultPanel.querySelector("[data-act=next]").addEventListener("click", e => { setMode("tempo"); setBpm(e.target.dataset.bpm); start(); });
   resultPanel.querySelector("[data-act=again]").addEventListener("click", () => {
-    resultPanel.hidden = true; startPanel.hidden = false; stage.classList.remove("fill"); requestAnimationFrame(fitKeys);
+    resultPanel.hidden = true; startPanel.hidden = false; stage.classList.remove("fill"); document.documentElement.classList.remove("no-gestures"); requestAnimationFrame(fitKeys);
   });
   const share = resultPanel.querySelector(".share");
   share.addEventListener("click", async () => {
@@ -236,6 +238,10 @@
     if (e.code === "Escape" && playing) { stop(); startPanel.hidden = false; }
   });
   window.addEventListener("resize", () => requestAnimationFrame(fitKeys));
+  // Pinch zoom (Safari gesture events) and double-tap zoom anywhere on the stage.
+  ["gesturestart", "gesturechange"].forEach(t => stage.addEventListener(t, e => e.preventDefault()));
+  let lastTap = 0;
+  stage.addEventListener("touchend", e => { const now = Date.now(); if (now - lastTap < 350 && e.cancelable && !e.target.closest("a, button, input, label")) e.preventDefault(); lastTap = now; }, { passive: false });
   setMode("learn"); setBpm(song.rungs[0]); fitKeys();
   if (document.fonts) document.fonts.ready.then(draw);
 })();

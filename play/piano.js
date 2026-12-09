@@ -179,6 +179,11 @@
       window.addEventListener("pointerup", up);
       window.addEventListener("pointercancel", up);
       el.addEventListener("contextmenu", e => e.preventDefault());
+      // iOS: stop double-tap zoom, the text-selection loupe and the long-press menu on the keys.
+      el.addEventListener("touchstart", e => { if (e.cancelable) e.preventDefault(); }, { passive: false });
+      el.addEventListener("touchmove", e => { if (e.cancelable) e.preventDefault(); }, { passive: false });
+      el.addEventListener("dblclick", e => e.preventDefault());
+      el.addEventListener("selectstart", e => e.preventDefault());
       window.addEventListener("blur", () => this.releaseAll());
     }
 
