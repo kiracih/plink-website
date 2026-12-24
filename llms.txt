@@ -1,6 +1,6 @@
 # Plink Piano
 
-> Plink Piano: Practice Tracker is an iPhone and iPad app (on the App Store: https://apps.apple.com/app/id6843278377; free download, optional Plink Plus subscription) that logs piano practice by itself. Connect a digital piano over USB or Bluetooth MIDI and play: Plink records practice time and streaks, recognises the pieces you play from the notes, and shows where you stumble. No account, no servers, works offline; data stays on the user's devices and their own iCloud.
+> Plink Piano: Practice Tracker is an iPhone and iPad app (on the App Store: https://apps.apple.com/app/id6843278377; free download, optional Plink Plus subscription) that logs piano practice by itself. Connect a digital piano over USB or Bluetooth MIDI and play: Plink records practice time and streaks, recognises the pieces you play from the notes, and shows where you stumble. Scored challenges (scales, arpeggios, Hanon nos. 1-20, short pieces) climb a tempo ladder; a Learn tab teaches note reading, ear training, Name that tune and ornaments in levels (one free round a day, unlimited with Plink Plus). No account, no servers, works offline; data stays on the user's devices and their own iCloud.
 
 ## Play
 
@@ -19,6 +19,10 @@
 - [How to connect a Casio digital piano to an iPhone or iPad](https://plinkpiano.com/guides/connect-casio-piano-iphone-midi.html): USB cable, or the WU-BT10 adapter for Bluetooth MIDI on most Privia and Celviano models; PX-S1000/3000 built-in Bluetooth is audio.
 - [Will my beginner digital piano work with a practice app on iPhone?](https://plinkpiano.com/guides/beginner-digital-piano-iphone-midi.html): USB MIDI on all common beginner models; Bluetooth MIDI built in on Roland FP-10 and Kawai ES120, audio only on Yamaha P-225 (UD-BT01 adds MIDI); cable steps.
 - [Piano Bluetooth MIDI won't connect to an app? A checklist](https://plinkpiano.com/guides/piano-bluetooth-midi-wont-connect.html): 10-step checklist for iPhone/iPad (Bluetooth audio vs MIDI, one device at a time, forget and re-pair, iOS Bluetooth permission, firmware, USB fallback) and a symptom table.
+- [How to learn to read piano notes as an adult](https://plinkpiano.com/guides/learn-to-read-piano-notes.html): an order (treble home, ledger lines, bass home, bass ledger lines, grand staff, sharps/flats/key signatures), landmark notes over mnemonics, play the exact key, five minutes a day.
+- [Ear training for piano: learn intervals in this order](https://plinkpiano.com/guides/piano-ear-training-intervals.html): octaves and fifths, thirds, seconds, fourths and sixths, all intervals, then major/minor chords; up, then down, then mixed; public-domain anchor tunes; hear two notes and play the second back.
+- [Piano ornaments explained: trill, mordent, turn and grace notes](https://plinkpiano.com/guides/piano-ornaments-trill-mordent-turn.html): signs and the notes each adds (on C), Baroque trills from the upper note vs later from the main note, naming differences, how to practise.
+- [Hanon exercises on a digital piano](https://plinkpiano.com/guides/hanon-exercises-digital-piano.html): The Virtuoso Pianist (1873, public domain), nos. 1-20; start around 60 BPM, raise in small steps when even, ten relaxed minutes, common mistakes (speed, tension).
 - [How long should an adult beginner practise piano?](https://plinkpiano.com/guides/how-long-adult-beginner-practice-piano.html): 15-30 minutes on most days; frequency beats length; teacher advice and research (sleep consolidation, spacing) summarised.
 
 ## Connect guides by model
