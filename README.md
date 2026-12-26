@@ -3,7 +3,8 @@
 The public site for Plink Piano (iOS app): home, privacy policy and terms of use.
 Static HTML and CSS, no build step, served by GitHub Pages from `main` at the root, on the custom domain https://plinkpiano.com (`CNAME` file; DNS at Cloudflare, records DNS only). Old kiracih.github.io/plink-website/ links redirect there.
 
-- `index.html`: the home page.
+- `index.html`: the home page (Practice and Learn side by side).
+- `learn/`: the Learn page (the app's fourth tab: note reading, ear training, Name that tune, ornaments; screenshots in `learn/img/` from pianotrack-ios store shots). Learn is teal (`--teal`), practice blue.
 - `privacy.html`: the privacy policy. App Store Connect's privacy policy URL points here.
 - `support.html`: help and contact. App Store Connect's support URL points here; contact is the support email, support@plinkpiano.com (iCloud+). Never link visitors to this repo or its issues.
 - `terms.html`: the terms of use. Subscriptions use Apple's standard EULA plus these terms.

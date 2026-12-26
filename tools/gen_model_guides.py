@@ -149,7 +149,7 @@ def page(m):
 <div class="wrap">
 <header class="top">
   <a class="brand" href=".././"><img src="../icon-256.png" alt="">Plink</a>
-  <nav><a href="../guides/">Guides</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></nav>
+  <nav><a href="../learn/">Learn</a><a href="../guides/">Guides</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></nav>
 </header>
 <main class="doc">
 <h1>{E(title)}</h1>

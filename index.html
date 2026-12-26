@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="apple-itunes-app" content="app-id=6843278377">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plink Piano: automatic practice tracker for digital pianos</title>
-<meta name="description" content="Plink logs your piano practice by itself. Connect your digital piano, play, and see your streak, your pieces and your progress. No account, works offline.">
+<title>Plink Piano: practice tracker, note reading and ear training for digital pianos</title>
+<meta name="description" content="Plink logs your piano practice by itself and teaches the theory around it. Connect your digital piano and play: streak, pieces and progress. Learn note reading, ear training and ornaments, level by level, with or without a piano. No account.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Plink Piano: the piano practice tracker that logs itself">
-<meta property="og:description" content="Connect your digital piano and play. Plink keeps your streak, finds your pieces and shows how they improve. No account, no tracking.">
+<meta property="og:title" content="Plink Piano: practise piano, learn the theory">
+<meta property="og:description" content="Plink logs your practice by itself: streak, pieces, progress. Its Learn tab teaches note reading, ear training, tunes by ear and ornaments, level by level. No account, no tracking.">
 <meta property="og:image" content="https://plinkpiano.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://plinkpiano.com/">
@@ -50,7 +50,19 @@
       "alternateName": "Plink",
       "operatingSystem": "iOS, iPadOS",
       "applicationCategory": "MusicApplication",
-      "description": "Plink logs your piano practice by itself. Connect your digital piano over USB or Bluetooth MIDI and play: it keeps your streak, finds the pieces you play and shows how they improve. Scored challenges (scales, Hanon, pieces) and a Learn tab for note reading, ear training and ornaments. No account, works offline.",
+      "description": "Plink logs your piano practice by itself. Connect your digital piano over USB or Bluetooth MIDI and play: it keeps your streak, finds the pieces you play and shows how they improve. Scored challenges (scales, Hanon, pieces). Learn: note reading, ear training, Name that tune and ornaments in 85 levels, answered on your piano or on screen, with or without a piano. No account, works offline.",
+      "featureList": [
+        "Automatic practice log over USB or Bluetooth MIDI",
+        "Daily goal and streak",
+        "Pieces found from the notes, with stumbles and tempo",
+        "Scored challenges: scales, arpeggios, Hanon, short pieces",
+        "Learn: note reading on treble, bass and grand staff",
+        "Learn: ear training, intervals and chords",
+        "Learn: Name that tune",
+        "Learn: ornaments (trill, mordent, turn, grace notes)",
+        "Replay with piano sound and falling notes",
+        "iCloud sync between iPhone and iPad"
+      ],
       "url": "https://plinkpiano.com/",
       "image": "https://plinkpiano.com/icon-256.png",
       "installUrl": "https://apps.apple.com/app/id6843278377",
@@ -75,18 +87,49 @@
 <div class="wrap">
 <header class="top">
   <a class="brand" href="./"><img src="icon-256.png" alt="">Plink</a>
-  <nav><a href="guides/">Guides</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  <nav><a href="learn/">Learn</a><a href="guides/">Guides</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
 </header>
 <main>
 <section class="hero">
   <div>
     <div class="bubble">Hi, I'm Plink. I listen while you play.</div>
-    <h1>The piano practice tracker that logs itself.</h1>
-    <p class="lede">Connect your digital piano and play. Plink keeps your streak, finds the pieces you're learning and shows how they're getting better. Nothing to start, nothing to type.</p>
+    <h1>Log your piano practice. Learn the theory.</h1>
+    <p class="lede">Connect your digital piano and play. Plink keeps your streak, finds the pieces you're learning and shows how they're getting better. And when you want more than playing, Learn teaches you to read notes and train your ear, even away from the piano.</p>
+    <div class="modes"><a class="pill practice" href="#practice">♪ Practice</a><a class="pill learn" href="#learn">♩ Learn</a></div>
     <a href="https://apps.apple.com/app/id6843278377" style="display:inline-block;margin:10px 0"><img src="appstore-badge.svg" alt="Download on the App Store" style="display:block;height:50px;width:auto"></a>
   </div>
   <div class="mascot"><img src="plink-santa.png" alt="Plink, three piano keys with a happy face, wearing a Santa hat" width="300" height="293"></div>
 </section>
+<section class="two" aria-label="Two sides of Plink">
+  <div class="side practice" id="practice">
+    <div>
+      <div class="tag">Practice</div>
+      <h2>It logs itself while you play.</h2>
+      <ul>
+        <li>Starts on the first note over USB or Bluetooth MIDI. No record button.</li>
+        <li>A daily goal, a kind streak and a calendar of the days that counted.</li>
+        <li>Pieces found from the notes, with stumbles and tempo for each.</li>
+        <li>Scored challenges: scales, Hanon and short pieces on a tempo ladder.</li>
+      </ul>
+    </div>
+    <img class="shot-img" src="learn/img/insights.webp" width="540" height="1173" alt="Plink Insights: a month calendar of practice days and the pieces played" loading="lazy">
+  </div>
+  <div class="side learn" id="learn-intro">
+    <div>
+      <div class="tag">Learn</div>
+      <h2>The theory, a few minutes a day.</h2>
+      <ul>
+        <li>Note reading: treble, bass, ledger lines, sharps and flats.</li>
+        <li>Ear training: hear two notes, play the second back.</li>
+        <li>Name that tune, and ornaments from trills to turns.</li>
+        <li>85 levels in units. Answer on your piano, or on screen with no piano at all.</li>
+      </ul>
+      <a class="more" href="learn/">How Learn works</a>
+    </div>
+    <img class="shot-img" src="learn/img/learn-path.webp" width="540" height="1173" alt="Plink Learn: the note reading path, with levels, stars and a unit test" loading="lazy">
+  </div>
+</section>
+
 <section class="season" aria-label="Christmas carols">
   <img src="christmas-carols.jpg" alt="Plink in a Santa hat at a piano under string lights, with golden notes falling onto the keys" width="1200" height="675">
   <div class="txt">
@@ -117,10 +160,25 @@
   <div class="card"><div class="ico">★</div><h3>A streak that's kind</h3><p>A daily goal you pick, a ring that fills as you play, and a week that shows the days that counted.</p></div>
   <div class="card"><div class="ico">♫</div><h3>Pieces, found from the notes</h3><p>No sheet music needed. Plink groups what you play into pieces and tracks stumbles and tempo for each.</p></div>
   <div class="card"><div class="ico">◎</div><h3>Challenges, scored</h3><p>Scales, Hanon and short pieces with a tempo ladder. Plink scores the notes, the tempo and how steady you were, and shows the bar where it slipped.</p></div>
-  <div class="card"><div class="ico">♩</div><h3>Learn, even away from the piano</h3><p>Read notes, train your ear, name the tune and learn ornaments, level by level. Answer on your piano or on screen. One round a day is free.</p></div>
   <div class="card"><div class="ico">▶</div><h3>Hear it back</h3><p>Replay any session with a real piano sound and watch the keys light up, to hear how far you've come.</p></div>
-  <div class="card"><div class="ico">⇄</div><h3>iPhone and iPad</h3><p>Practice on either one. Turn on iCloud sync and your history follows you, in your own iCloud.</p></div>
-  <div class="card"><div class="ico">✓</div><h3>No account, ever</h3><p>Plink works offline from the first minute. No sign-up, no ads, no tracking.</p></div>
+  <div class="card"><div class="ico">⇄</div><h3>iPhone and iPad, no account</h3><p>No sign-up, no ads, works offline. Turn on iCloud sync and your history follows you, in your own iCloud.</p></div>
+</section>
+
+<section class="learnsec" id="learn" aria-labelledby="learn-h">
+  <h2 id="learn-h"><span class="t">Learn</span>: read notes, train your ear</h2>
+  <p>Learn is Plink's fourth tab. Short rounds of five questions in four paths, from the first notes around middle C to key signatures and chords. Play your answer on your digital piano, or tap it on screen when there's no piano nearby. Learn rounds are kept apart from your practice time.</p>
+  <div class="cats">
+    <div class="cat"><img class="shot-img" src="learn/img/note-reading.webp" width="540" height="1173" alt="A note reading question: a note on the treble staff, answered on the keys" loading="lazy"><span class="lv">30 levels</span><h3>Note reading</h3><p>Treble and bass staff, ledger lines, the grand staff, then sharps, flats and keys.</p></div>
+    <div class="cat"><img class="shot-img" src="learn/img/ear-training.webp" width="540" height="1173" alt="An ear training question: hear the first note, then find the second on the keys" loading="lazy"><span class="lv">30 levels</span><h3>Ear training</h3><p>Hear two notes and play the second back. Octaves and fifths first, up to every interval and chords.</p></div>
+    <div class="cat"><img class="shot-img" src="learn/img/name-that-tune.webp" width="540" height="1173" alt="Name that tune: a melody plays and you pick its name" loading="lazy"><span class="lv">15 levels</span><h3>Name that tune</h3><p>48 public-domain melodies, from Twinkle to the Moonlight Sonata. Some open as a challenge to play.</p></div>
+    <div class="cat"><img class="shot-img" src="learn/img/ornaments.webp" width="540" height="1173" alt="An ornament question: a sign above a note and three names to choose from" loading="lazy"><span class="lv">10 levels</span><h3>Ornaments</h3><p>Know the sign, then play it: trills, mordents, turns and grace notes.</p></div>
+  </div>
+  <div class="facts">
+    <div class="card"><div class="ico">★</div><h3>Levels you can see</h3><p>Stars for each round, three to open the next level, and a unit test with a badge every five levels. A placement round lets you skip what you know.</p></div>
+    <div class="card"><div class="ico">♩</div><h3>With or without a piano</h3><p>On your piano you answer on the real keys, so reading turns into playing. Without one, the keys are on screen.</p></div>
+    <div class="card"><div class="ico">◷</div><h3>One free round a day</h3><p>Every path and level, one round a day for free. Plink Plus makes it unlimited.</p></div>
+  </div>
+  <p style="margin-top:22px"><a class="btn-teal" href="learn/">See every Learn level</a></p>
 </section>
 
 <section class="compat" aria-labelledby="compat">

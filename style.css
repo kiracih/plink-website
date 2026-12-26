@@ -73,3 +73,42 @@ footer a { color: var(--muted); }
 .doc .guides { list-style: none; padding: 0; display: grid; gap: 14px; }
 .doc .guides li { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 20px; margin: 0; }
 .doc .guides span { color: var(--muted); font-size: 15px; }
+
+/* Learn (the app's 4th tab, teal: Theme.learn*). Practice stays blue. */
+:root { --teal: #0A7C78; --onteal: #FFFFFF; --mint: #DDF3F1; --tealtext: #075E5B; }
+@media (prefers-color-scheme: dark) { :root { --teal: #4FC9C2; --onteal: #10302E; --mint: #173E3C; --tealtext: #9FE6E0; } }
+.hero .modes { display: flex; flex-wrap: wrap; gap: 10px; margin: -8px 0 22px; }
+.pill { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 7px 14px; font: 800 15px var(--display); text-decoration: none; }
+.pill.practice { background: var(--sky); color: var(--blue); }
+.pill.learn { background: var(--mint); color: var(--tealtext); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 0 0 48px; }
+.side { border-radius: 26px; padding: 26px; display: grid; grid-template-columns: 1fr 150px; gap: 18px; align-items: start; }
+.side.practice { background: var(--sky); }
+.side.learn { background: var(--mint); }
+.side .tag { font: 800 13px var(--display); letter-spacing: .06em; text-transform: uppercase; }
+.side.practice .tag { color: var(--blue); }
+.side.learn .tag { color: var(--tealtext); }
+.side h2 { font-size: clamp(24px, 3vw, 30px); margin: 6px 0 10px; }
+.side ul { margin: 0; padding-left: 18px; color: var(--ink); font-size: 15px; }
+.side li { margin: 4px 0; }
+.side .more { display: inline-block; margin-top: 12px; }
+.side.learn a { color: var(--tealtext); }
+.shot-img { width: 100%; height: auto; border-radius: 18px; display: block; box-shadow: 0 6px 24px rgba(27, 26, 58, .14); background: var(--card); }
+.learnsec { padding: 0 0 56px; }
+.learnsec > p { color: var(--muted); max-width: 62ch; margin: 10px 0 22px; }
+.learnsec h2 .t { color: var(--teal); }
+.cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.cat { background: var(--card); border: 1.5px solid var(--line); border-radius: 22px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.cat h3 { font-size: 19px; }
+.cat p { margin: 0; color: var(--muted); font-size: 14.5px; }
+.cat .lv { font: 800 13px var(--display); color: var(--tealtext); background: var(--mint); border-radius: 999px; padding: 3px 10px; align-self: flex-start; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; }
+.facts .card .ico { background: var(--mint); color: var(--teal); }
+.btn-teal { display: inline-block; background: var(--teal); color: var(--onteal); text-decoration: none; border-radius: 12px; padding: 11px 18px; font: 800 16px var(--display); }
+.units { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.units .card ol { margin: 8px 0 0; padding-left: 20px; color: var(--ink); font-size: 15px; }
+.faq h3 { margin-top: 22px; }
+.faq p { margin: 6px 0 0; }
+@media (max-width: 900px) { .cats { grid-template-columns: repeat(2, 1fr); } .two { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .facts, .units { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .side { grid-template-columns: 1fr 110px; padding: 20px; } }
