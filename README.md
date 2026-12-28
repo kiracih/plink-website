@@ -23,7 +23,7 @@ Static HTML and CSS, no build step, served by GitHub Pages from `main` at the ro
   graph: Organization (`#organization`, with `sameAs` to the Instagram and TikTok profiles),
   WebSite, and SoftwareApplication (App Store `installUrl`, free `offers`) matching its visible
   text. Guides' Article `publisher` points to the same Organization.
-- Every footer links Instagram (instagram.com/plinkpiano) and TikTok (tiktok.com/@plinkpiano)
+- Every footer links Instagram (instagram.com/plinkpiano), TikTok (tiktok.com/@plinkpiano) and YouTube (youtube.com/@plinkpiano)
   with `rel="me"`; llms.txt lists them under Follow. New social profiles go in all three places.
 
 Custom domain: the `CNAME` file holds plinkpiano.com. Cloudflare DNS has the four GitHub Pages

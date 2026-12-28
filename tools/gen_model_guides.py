@@ -120,7 +120,7 @@ def page(m):
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "datePublished": DATE, "dateModified": DATE,
           "mainEntityOfPage": url, "about": {"@type": "Product", "name": name, "brand": {"@type": "Brand", "name": m['brand']}},
           "publisher": {"@type": "Organization", "@id": "https://plinkpiano.com/#organization", "name": "Plink Piano", "url": "https://plinkpiano.com/",
-                        "sameAs": ["https://www.instagram.com/plinkpiano", "https://www.tiktok.com/@plinkpiano"]}}
+                        "sameAs": ["https://www.instagram.com/plinkpiano", "https://www.tiktok.com/@plinkpiano", "https://www.youtube.com/@plinkpiano"]}}
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -185,6 +185,7 @@ def page(m):
   <a href="mailto:support@plinkpiano.com">Contact</a>
   <a href="https://www.instagram.com/plinkpiano" rel="me noopener">Instagram</a>
   <a href="https://www.tiktok.com/@plinkpiano" rel="me noopener">TikTok</a>
+  <a href="https://www.youtube.com/@plinkpiano" rel="me noopener">YouTube</a>
   <span>Roland, Yamaha, Kawai, Casio and other product names are trademarks of their owners; Plink is not affiliated with them.</span>
 </footer>
 </div>
